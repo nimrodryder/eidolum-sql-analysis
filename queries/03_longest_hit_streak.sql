@@ -32,5 +32,5 @@ SELECT f.name, f.source_type, b.run_length AS longest_hit_streak, b.run_start, b
 FROM best_run b
 JOIN forecasters f USING (forecaster_id)
 WHERE b.rn = 1
-ORDER BY longest_hit_streak DESC, f.name
+ORDER BY longest_hit_streak DESC, f.name COLLATE "C"  -- byte order, same on every server
 LIMIT 10;

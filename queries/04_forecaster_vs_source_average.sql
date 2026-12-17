@@ -23,5 +23,5 @@ SELECT name, source_type, calls,
        ROUND(100 * (accuracy - source_accuracy), 1) AS points_above_source
 FROM with_source
 WHERE calls >= 50
-ORDER BY points_above_source DESC, name
+ORDER BY points_above_source DESC, name COLLATE "C"  -- byte order, same on every server
 LIMIT 15;

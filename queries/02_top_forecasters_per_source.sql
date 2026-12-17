@@ -21,4 +21,4 @@ ranked AS (
 SELECT source_type, rank_in_source, name, calls, ROUND(100 * accuracy, 1) AS accuracy_pct
 FROM ranked
 WHERE rank_in_source <= 5
-ORDER BY source_type, rank_in_source, name;
+ORDER BY source_type, rank_in_source, name COLLATE "C";  -- byte order, same on every server
