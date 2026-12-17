@@ -1,0 +1,16 @@
+source_type,rank_in_source,name,calls,accuracy_pct
+Wall Street analyst,1,Michael Rose,22,95.5
+Wall Street analyst,2,Ken Herbert,25,88.0
+Wall Street analyst,3,Michael Ciarmoli,34,86.8
+Wall Street analyst,4,Keith Horowitz,21,85.7
+Wall Street analyst,5,Michael Sison,30,85.0
+X,1,MMatters22596,25,54.0
+X,2,Incite_corp,47,53.2
+X,3,Blake33x,21,47.6
+X,4,MarcJacksonLA,20,42.5
+X,5,LennaertSnyder,21,40.5
+YouTube,1,Ales World of Stocks,73,75.3
+YouTube,2,Dividend Data,30,66.7
+YouTube,3,Chip Stock Investor,73,65.8
+YouTube,4,The Quality Investor,56,63.4
+YouTube,5,Financial Education,37,62.2

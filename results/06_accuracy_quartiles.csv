@@ -1,0 +1,5 @@
+quartile,forecasters,min_accuracy_pct,max_accuracy_pct,avg_accuracy_pct,youtube_or_x
+1,117,19.6,46.8,38.2,13
+2,117,46.9,53.3,50.1,7
+3,117,53.4,60.9,57.4,3
+4,116,61.0,95.5,68.8,6

@@ -1,0 +1,7 @@
+check_no,check_name,problems
+1,predictions with unknown forecaster,0
+2,predictions with unknown ticker,0
+3,forecasters with no calls in the sample,0
+4,"extra copies of the same call (forecaster, ticker, date, direction, window)",16
+5,evaluation_date not equal to prediction_date + window_days,113
+6,(info) tickers with sector 'Other',1066
